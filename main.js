@@ -103,10 +103,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 5. CENTRALIZED EXTERNAL DESTINATIONS CONFIGURATION
   // Automatically sets destination URLs for all buttons & links across the page
-  // 1. Free Webinar Registration
-  document.querySelectorAll('a[data-webinar-url], .btn-webinar-cta').forEach(link => {
-    link.href = CONFIG.WEBINAR_REGISTRATION_URL;
-  });
+  // 1. Free Webinar Registration (replaced by direct PDF download links)
+  // document.querySelectorAll('a[data-webinar-url], .btn-webinar-cta').forEach(link => {
+  //   link.href = CONFIG.WEBINAR_REGISTRATION_URL;
+  // });
 
   // 2. Explore the Programme
   document.querySelectorAll('a[data-explore-programme], #btn-explore-programme-link').forEach(link => {
